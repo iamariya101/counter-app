@@ -24,4 +24,4 @@ This project was built to practice:
 *Built by jubril ishola.*
 
 ## 🔗 Live Demo
-(Coming soon via GitHub Pages)
+https://iamariya101.github.io/counter-app/
